@@ -1,0 +1,13 @@
+[project]
+name = "poker-equity"
+version = "0.1.0"
+description = "Monte Carlo pre-flop equity estimator with a 7-card evaluator."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[project.scripts]
+poker-equity = "scr.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
