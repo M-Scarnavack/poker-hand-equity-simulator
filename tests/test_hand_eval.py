@@ -1,5 +1,5 @@
-from scr.cards import make_card
-from scr.hand_eval import hand_rank_5
+from src.cards import make_card
+from src.hand_eval import hand_rank_5
 
 def c(r, s):
     return make_card(r, s)

@@ -1,4 +1,4 @@
-# scr/equity.py
+# src/equity.py
 import random
 from typing import List, Tuple, Optional
 from .cards import deck, Card

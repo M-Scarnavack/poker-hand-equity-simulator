@@ -1,8 +1,8 @@
 # poker_hand_evaluator.py
 # Interactive Texas Hold'em win probability estimator.
 
-from scr.cards import make_card
-from scr.equity import simulate_equity
+from src.cards import make_card
+from src.equity import simulate_equity
 
 def main():
     print("=== Poker Hand Win Probability (Monte Carlo Texas Hold'em) ===")
